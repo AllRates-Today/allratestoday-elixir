@@ -30,3 +30,5 @@ API errors return `{:error, %AllRatesToday.Error{}}` with the HTTP `status`.
 If you show rates from the Open API on a public page, add a visible link to AllRatesToday. See the [terms](https://allratestoday.com/terms/#attribution).
 
 MIT license. [API documentation](https://allratestoday.com/docs/)
+
+<sub>AllRatesToday is a trading name of ALLRATESTODAY LIMITED, registered in England and Wales, company number 17660007.</sub>
